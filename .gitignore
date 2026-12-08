@@ -48,3 +48,6 @@ supabase/.branches
 .impeccable/decision/
 .impeccable/review/
 .impeccable/config.local.json
+
+.vercel
+.env*
